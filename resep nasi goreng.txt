@@ -1,0 +1,7 @@
+resep nasi goreng
+bahan-bahan : 
+-nasi
+-telur
+
+Langkah-Langkah:
+1. Goreng Nasi
