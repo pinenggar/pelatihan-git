@@ -6,5 +6,5 @@ bahan-bahan :
 Langkah-Langkah:
 1. Goreng Nasi
 2. Panaskan minyak sampai mendidih
-3. Masukkan nasi ke dalam wajan
-4. Masukkan Telor
+3. Masukkan Telor
+4. Masukkan nasi ke dalam wajan
